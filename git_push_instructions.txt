@@ -1,0 +1,32 @@
+# Git Commands to Commit and Push Your Local Project to GitHub
+
+1. Initialize git repository (if not already done):
+```
+git init
+```
+
+2. Add all files to staging:
+```
+git add .
+```
+
+3. Commit the changes:
+```
+git commit -m "Initial commit - Surprise Girlfriend Website"
+```
+
+4. Add your GitHub remote repository (replace with your repo URL):
+```
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+```
+
+5. Push the commits to the main branch:
+```
+git push -u origin main
+```
+
+---
+
+Make sure to replace `YOUR_USERNAME` and `YOUR_REPO_NAME` with your actual GitHub username and repository name.
+
+After pushing, you can proceed to deploy on Vercel by linking this GitHub repository.
